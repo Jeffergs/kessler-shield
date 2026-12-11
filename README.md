@@ -19,6 +19,8 @@
 
 # 📑 Índice
 
+<a id="indice"></a>
+
 1. [📝 Descrição do desafio](#desafio)
 2. [🎯 Objetivo da entrega](#entrega)
 3. [🌍 Sobre o projeto](#sobre-o-projeto)
@@ -43,6 +45,8 @@ Satélites já são utilizados para monitorar o clima, orientar o agronegócio, 
 
 O desafio consistia em propor uma solução inovadora capaz de conectar a exploração espacial com problemas e oportunidades reais, utilizando tecnologia, dados, infraestrutura espacial ou novos modelos de negócio.
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
 
 <a id="entrega"></a>
@@ -55,6 +59,8 @@ Desenvolver um MVP web interativo que apresentasse uma prova de conceito da solu
 - Layout responsivo para desktop e mobile
 - Scripts JS para simular funcionalidades
 - Vídeo pitch de até 3 minutos demonstrando o protótipo
+
+⬆️ [Voltar ao índice](#indice)
 
 ---
 
@@ -72,6 +78,8 @@ O projeto combina:
 
 Seu objetivo é demonstrar como inovação e engenharia podem proteger infraestruturas críticas dependentes do espaço.
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
 
 <a id="problema"></a>
@@ -87,7 +95,10 @@ A órbita terrestre está cada vez mais congestionada por resíduos espaciais ge
 
 Esses detritos podem desencadear a [**Síndrome de Kessler**](https://misteriosdomundo.org/sindrome-de-kessler/), um efeito cascata onde colisões geram novos fragmentos, aumentando exponencialmente o risco orbital.
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
+
 <a id="solucao-proposta"></a>
 # 💡 Solução proposta
 
@@ -102,7 +113,10 @@ O **Kessler Shield** propõe um sistema de remoção de detritos baseado em **Po
 
 Essa abordagem reduz riscos de colisão e ajuda a preservar a sustentabilidade orbital.
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
+
 <a id="impacto"></a>
 # 📈 Impacto
 
@@ -121,7 +135,10 @@ Essa abordagem reduz riscos de colisão e ajuda a preservar a sustentabilidade o
 - Preservação da órbita terrestre
 - Futuro mais seguro para missões espaciais
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
+
 <a id="tecnologias"></a>
 # 💻 Tecnologias utilizadas
 
@@ -152,7 +169,10 @@ Essa abordagem reduz riscos de colisão e ajuda a preservar a sustentabilidade o
 - Intersection Observer
 - Simulações animadas customizadas
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
+
 <a id="paginas"></a>
 # 📃 Páginas
 
@@ -193,7 +213,10 @@ Essa abordagem reduz riscos de colisão e ajuda a preservar a sustentabilidade o
 <img width="1359" height="639" alt="Screenshot 2026-06-28 at 14-59-11 Kessler Shield" src="https://github.com/user-attachments/assets/f0dcd569-a406-4768-8ac5-b449b51eabfb" />
 <img width="1359" height="639" alt="Screenshot 2026-06-28 at 15-01-20 Kessler Shield" src="https://github.com/user-attachments/assets/b0a84dba-8422-4f78-93e0-2be67fd95f12" />
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
+
 <a id="simulador"></a>
 # 🧪 Sobre o simulador interativo
 
@@ -207,7 +230,10 @@ O simulador permite:
 
 Essa abordagem melhora significativamente a didática da apresentação e torna a solução mais tangível para o usuário.
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
+
 <a id="estrutura"></a>
 # 📂 Estrutura do Projeto
 
@@ -231,6 +257,8 @@ src
 ├── App.jsx
 └── main.jsx
 ```
+
+⬆️ [Voltar ao índice](#indice)
 
 ---
 <a id="execucao"></a>
@@ -273,6 +301,8 @@ npm run dev
 npm run build
 ```
 
+⬆️ [Voltar ao índice](#indice)
+
 ---
 <a id="decisoes"></a>
 # 🧠 Decisões Técnicas
@@ -282,6 +312,8 @@ npm run build
 - Framer Motion para UX premium
 - Simulador visual para reforço didático
 - Storytelling visual voltado para apresentações
+
+⬆️ [Voltar ao índice](#indice)
 
 ---
 
@@ -340,4 +372,8 @@ npm run build
 &nbsp &nbsp &nbsp &nbsp ✅ Colaboração na correção de bugs críticos da aplicação
 
 </div>
+
+<br>
+
+⬆️ [Voltar ao índice](#indice)
 
