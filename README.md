@@ -320,8 +320,7 @@ npm run build
 <a id="equipe"></a>
 # 👨‍💻 Equipe
 
-## 👥 Membros
-
+### 👥 Membros
 
 <div align="center">
 
@@ -334,43 +333,54 @@ npm run build
 ### 📋Tarefas de cada membro
 
 <div>
-👨‍💻André Melo <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Desenvolvimento criativo do projeto <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Criação do vídeo pitch
+  👨‍💻 André Melo
+  <ul>
+    <li>✅ Desenvolvimento criativo do projeto.</li>
+    <li>✅ Criação do vídeo pitch.</li>
+  </ul>
+</div>
+<div>
+
+<br>
+
+<div>
+  👨‍💻 Gabriel Soares
+  <ul>
+    <li>✅ Desenvolvimento da página de "Solução" e da seção "Quem somos".</li>
+    <li>✅ Colaboração na correção de bugs críticos da aplicação.</li>
+  </ul>
 </div>
 
 <br>
 
 <div>
-👨‍💻Gabriel Soares <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Desenvolvimento a página de "Solução" e a seção "Quem somos" <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Colaboroção na correção de bugs críticos da aplicação <br>
+  👨‍💻 Jefferson Gomes
+  <ul>
+    <li>✅ Criação da página "Financeiro".</li>
+    <li>✅ Documentação do projeto (README).</li>
+  </ul>
 </div>
 
 <br>
 
 <div>
-👨‍💻 Jefferson Gomes <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Criação da página "Financeiro" <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Documentação do projeto (ReadMe) 
+  👩‍💻 Natalia Lugao
+  <ul>
+    <li>✅ Desenvolvimento da identidade visual do projeto.</li>
+    <li>✅ Criação das páginas "Simulador" e "Referências", além de parte da "Home".</li>
+  </ul>
 </div>
+<div>
 
 <br>
 
 <div>
-👩‍💻Natalia Lugao <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Desenvolvimento da identidade visual do projeto <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Criação da página "Simulador", "Referências" e parte da "Home" <br>
-</div>
-
-<br>
-
-<div>
-👩‍💻Sophia Coelho <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Criação da "Área de contato" <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Criação da acessibilidade e tradução das telas <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Colaboração na correção de bugs críticos da aplicação
-
+  👩‍💻 Sophia Coelho
+  <ul>
+    <li>✅ Criação da "Área de contato".</li>
+    <li>✅ Criação dos recursos de acessibilidade e tradução das telas.</li>
+    <li>✅ Colaboração na correção de bugs críticos da aplicação.</li>
+  </ul>
 </div>
 
 <br>
